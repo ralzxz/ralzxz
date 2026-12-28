@@ -1,0 +1,432 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+    viewBox="0 0 1200 586" width="1200" height="586" role="img" aria-labelledby="title description">
+  <title id="title">Contribution city of @ralzxz</title>
+  <desc id="description">2025-12-28 to 2026-12-28: 60 contributions on 18 days. Busiest day: 16 contributions.</desc>
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; font-weight: 600; fill: #65e1ce }
+    .mono { font-family: 'Courier New', monospace }
+    .total { font: 900 41px system-ui, sans-serif; fill: #d5fcf6 }
+    .date { font-size: 13px; font-weight: 400; fill: #57bbad }
+    @keyframes grow { from { transform: translateY(0) } }
+    @media (prefers-reduced-motion: no-preference) {
+      .rise { animation: grow 3.35s cubic-bezier(.33,.4,.66,1) }
+    }
+  </style>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#052f2e"/>
+      <stop offset=".5" stop-color="#124d4a"/>
+      <stop offset="1" stop-color="#042f2e"/>
+    </linearGradient>
+    <path id="roof" d="M-13.1 0 0-7.5 13.1 0 0 7.5Z"/>
+    <g id="tile">
+      <path fill="#074541" d="M-13.1 0 0 7.5 13.1 0v5L0 12.5-13.1 5Z"/>
+      <use xlink:href="#roof" fill="#126660"/>
+    </g>
+    <clipPath id="lot">
+      <path d="M-14-230H14V0L0 8-14 0Z"/>
+    </clipPath>
+    <g id="tower">
+      <path d="M-13.1 0 0-7.5 13.1 0V230h-26.2Z"/>
+      <path fill="#002725" opacity=".16" d="M-13.1 0 0 7.5V230h-13.1Z"/>
+      <path fill="#002725" opacity=".34" d="M13.1 0 0 7.5V230h13.1Z"/>
+    </g>
+  </defs>
+  <rect x=".75" y=".75" width="1198.5" height="584.5" rx="26"
+      fill="url(#sky)" stroke="#158b7e" stroke-width="1.5"/>
+  <g transform="translate(47 0)" font-size="16.5">
+    <text y="72" class="mono" font-size="15.5" letter-spacing="2">CONTRIBUTION CITY</text>
+    <text y="121" class="total">60</text>
+    <text y="151">contributions in the last year</text>
+    <text y="196">18 active days</text>
+    <text y="223">Busiest day: 16</text>
+    <text y="531" class="mono" font-weight="400">@ralzxz</text>
+    <text y="556" class="date">Dec 28, 2025 – Dec 28, 2026</text>
+  </g>
+  <g transform="translate(341 79) scale(1.000000)">
+    <use xlink:href="#tile" x="94.5" y="7.75"/>
+    <use xlink:href="#tile" x="81" y="15.5"/>
+    <use xlink:href="#tile" x="67.5" y="23.25"/>
+    <use xlink:href="#tile" x="54" y="31"/>
+    <use xlink:href="#tile" x="40.5" y="38.75"/>
+    <use xlink:href="#tile" x="27" y="46.5"/>
+    <use xlink:href="#tile" x="13.5" y="54.25"/>
+    <use xlink:href="#tile" x="108" y="15.5"/>
+    <use xlink:href="#tile" x="94.5" y="23.25"/>
+    <use xlink:href="#tile" x="81" y="31"/>
+    <use xlink:href="#tile" x="67.5" y="38.75"/>
+    <use xlink:href="#tile" x="54" y="46.5"/>
+    <use xlink:href="#tile" x="40.5" y="54.25"/>
+    <use xlink:href="#tile" x="27" y="62"/>
+    <use xlink:href="#tile" x="121.5" y="23.25"/>
+    <use xlink:href="#tile" x="108" y="31"/>
+    <use xlink:href="#tile" x="94.5" y="38.75"/>
+    <use xlink:href="#tile" x="81" y="46.5"/>
+    <use xlink:href="#tile" x="67.5" y="54.25"/>
+    <use xlink:href="#tile" x="54" y="62"/>
+    <use xlink:href="#tile" x="40.5" y="69.75"/>
+    <use xlink:href="#tile" x="135" y="31"/>
+    <use xlink:href="#tile" x="121.5" y="38.75"/>
+    <use xlink:href="#tile" x="108" y="46.5"/>
+    <use xlink:href="#tile" x="94.5" y="54.25"/>
+    <use xlink:href="#tile" x="81" y="62"/>
+    <use xlink:href="#tile" x="67.5" y="69.75"/>
+    <use xlink:href="#tile" x="54" y="77.5"/>
+    <use xlink:href="#tile" x="148.5" y="38.75"/>
+    <use xlink:href="#tile" x="135" y="46.5"/>
+    <use xlink:href="#tile" x="121.5" y="54.25"/>
+    <use xlink:href="#tile" x="108" y="62"/>
+    <use xlink:href="#tile" x="94.5" y="69.75"/>
+    <use xlink:href="#tile" x="81" y="77.5"/>
+    <use xlink:href="#tile" x="67.5" y="85.25"/>
+    <use xlink:href="#tile" x="162" y="46.5"/>
+    <use xlink:href="#tile" x="148.5" y="54.25"/>
+    <use xlink:href="#tile" x="135" y="62"/>
+    <use xlink:href="#tile" x="121.5" y="69.75"/>
+    <use xlink:href="#tile" x="108" y="77.5"/>
+    <use xlink:href="#tile" x="94.5" y="85.25"/>
+    <use xlink:href="#tile" x="81" y="93"/>
+    <use xlink:href="#tile" x="175.5" y="54.25"/>
+    <use xlink:href="#tile" x="162" y="62"/>
+    <use xlink:href="#tile" x="148.5" y="69.75"/>
+    <use xlink:href="#tile" x="135" y="77.5"/>
+    <use xlink:href="#tile" x="121.5" y="85.25"/>
+    <use xlink:href="#tile" x="108" y="93"/>
+    <use xlink:href="#tile" x="94.5" y="100.75"/>
+    <use xlink:href="#tile" x="189" y="62"/>
+    <use xlink:href="#tile" x="175.5" y="69.75"/>
+    <use xlink:href="#tile" x="162" y="77.5"/>
+    <use xlink:href="#tile" x="148.5" y="85.25"/>
+    <use xlink:href="#tile" x="135" y="93"/>
+    <use xlink:href="#tile" x="121.5" y="100.75"/>
+    <use xlink:href="#tile" x="108" y="108.5"/>
+    <use xlink:href="#tile" x="202.5" y="69.75"/>
+    <use xlink:href="#tile" x="189" y="77.5"/>
+    <use xlink:href="#tile" x="175.5" y="85.25"/>
+    <use xlink:href="#tile" x="162" y="93"/>
+    <use xlink:href="#tile" x="148.5" y="100.75"/>
+    <use xlink:href="#tile" x="135" y="108.5"/>
+    <use xlink:href="#tile" x="121.5" y="116.25"/>
+    <use xlink:href="#tile" x="216" y="77.5"/>
+    <use xlink:href="#tile" x="202.5" y="85.25"/>
+    <use xlink:href="#tile" x="189" y="93"/>
+    <use xlink:href="#tile" x="175.5" y="100.75"/>
+    <use xlink:href="#tile" x="162" y="108.5"/>
+    <use xlink:href="#tile" x="148.5" y="116.25"/>
+    <use xlink:href="#tile" x="135" y="124"/>
+    <use xlink:href="#tile" x="229.5" y="85.25"/>
+    <use xlink:href="#tile" x="216" y="93"/>
+    <use xlink:href="#tile" x="202.5" y="100.75"/>
+    <use xlink:href="#tile" x="189" y="108.5"/>
+    <use xlink:href="#tile" x="175.5" y="116.25"/>
+    <use xlink:href="#tile" x="162" y="124"/>
+    <use xlink:href="#tile" x="148.5" y="131.75"/>
+    <use xlink:href="#tile" x="243" y="93"/>
+    <use xlink:href="#tile" x="229.5" y="100.75"/>
+    <use xlink:href="#tile" x="216" y="108.5"/>
+    <use xlink:href="#tile" x="202.5" y="116.25"/>
+    <use xlink:href="#tile" x="189" y="124"/>
+    <use xlink:href="#tile" x="175.5" y="131.75"/>
+    <use xlink:href="#tile" x="162" y="139.5"/>
+    <use xlink:href="#tile" x="256.5" y="100.75"/>
+    <use xlink:href="#tile" x="243" y="108.5"/>
+    <use xlink:href="#tile" x="229.5" y="116.25"/>
+    <use xlink:href="#tile" x="216" y="124"/>
+    <use xlink:href="#tile" x="202.5" y="131.75"/>
+    <use xlink:href="#tile" x="189" y="139.5"/>
+    <use xlink:href="#tile" x="175.5" y="147.25"/>
+    <use xlink:href="#tile" x="270" y="108.5"/>
+    <use xlink:href="#tile" x="256.5" y="116.25"/>
+    <use xlink:href="#tile" x="243" y="124"/>
+    <use xlink:href="#tile" x="229.5" y="131.75"/>
+    <use xlink:href="#tile" x="216" y="139.5"/>
+    <use xlink:href="#tile" x="202.5" y="147.25"/>
+    <use xlink:href="#tile" x="189" y="155"/>
+    <use xlink:href="#tile" x="283.5" y="116.25"/>
+    <use xlink:href="#tile" x="270" y="124"/>
+    <use xlink:href="#tile" x="256.5" y="131.75"/>
+    <use xlink:href="#tile" x="243" y="139.5"/>
+    <use xlink:href="#tile" x="229.5" y="147.25"/>
+    <use xlink:href="#tile" x="216" y="155"/>
+    <use xlink:href="#tile" x="202.5" y="162.75"/>
+    <use xlink:href="#tile" x="297" y="124"/>
+    <use xlink:href="#tile" x="283.5" y="131.75"/>
+    <use xlink:href="#tile" x="270" y="139.5"/>
+    <use xlink:href="#tile" x="256.5" y="147.25"/>
+    <use xlink:href="#tile" x="243" y="155"/>
+    <use xlink:href="#tile" x="229.5" y="162.75"/>
+    <use xlink:href="#tile" x="216" y="170.5"/>
+    <use xlink:href="#tile" x="310.5" y="131.75"/>
+    <use xlink:href="#tile" x="297" y="139.5"/>
+    <use xlink:href="#tile" x="283.5" y="147.25"/>
+    <use xlink:href="#tile" x="270" y="155"/>
+    <use xlink:href="#tile" x="256.5" y="162.75"/>
+    <use xlink:href="#tile" x="243" y="170.5"/>
+    <use xlink:href="#tile" x="229.5" y="178.25"/>
+    <use xlink:href="#tile" x="324" y="139.5"/>
+    <use xlink:href="#tile" x="310.5" y="147.25"/>
+    <use xlink:href="#tile" x="297" y="155"/>
+    <use xlink:href="#tile" x="283.5" y="162.75"/>
+    <use xlink:href="#tile" x="270" y="170.5"/>
+    <use xlink:href="#tile" x="256.5" y="178.25"/>
+    <use xlink:href="#tile" x="243" y="186"/>
+    <use xlink:href="#tile" x="337.5" y="147.25"/>
+    <use xlink:href="#tile" x="324" y="155"/>
+    <use xlink:href="#tile" x="310.5" y="162.75"/>
+    <use xlink:href="#tile" x="297" y="170.5"/>
+    <use xlink:href="#tile" x="283.5" y="178.25"/>
+    <use xlink:href="#tile" x="270" y="186"/>
+    <use xlink:href="#tile" x="256.5" y="193.75"/>
+    <use xlink:href="#tile" x="351" y="155"/>
+    <use xlink:href="#tile" x="337.5" y="162.75"/>
+    <use xlink:href="#tile" x="324" y="170.5"/>
+    <use xlink:href="#tile" x="310.5" y="178.25"/>
+    <use xlink:href="#tile" x="297" y="186"/>
+    <use xlink:href="#tile" x="283.5" y="193.75"/>
+    <use xlink:href="#tile" x="270" y="201.5"/>
+    <use xlink:href="#tile" x="364.5" y="162.75"/>
+    <use xlink:href="#tile" x="351" y="170.5"/>
+    <use xlink:href="#tile" x="337.5" y="178.25"/>
+    <use xlink:href="#tile" x="324" y="186"/>
+    <use xlink:href="#tile" x="310.5" y="193.75"/>
+    <use xlink:href="#tile" x="297" y="201.5"/>
+    <use xlink:href="#tile" x="283.5" y="209.25"/>
+    <use xlink:href="#tile" x="378" y="170.5"/>
+    <use xlink:href="#tile" x="364.5" y="178.25"/>
+    <use xlink:href="#tile" x="351" y="186"/>
+    <use xlink:href="#tile" x="337.5" y="193.75"/>
+    <use xlink:href="#tile" x="324" y="201.5"/>
+    <use xlink:href="#tile" x="310.5" y="209.25"/>
+    <use xlink:href="#tile" x="297" y="217"/>
+    <use xlink:href="#tile" x="391.5" y="178.25"/>
+    <use xlink:href="#tile" x="378" y="186"/>
+    <use xlink:href="#tile" x="364.5" y="193.75"/>
+    <use xlink:href="#tile" x="351" y="201.5"/>
+    <use xlink:href="#tile" x="337.5" y="209.25"/>
+    <use xlink:href="#tile" x="324" y="217"/>
+    <use xlink:href="#tile" x="310.5" y="224.75"/>
+    <use xlink:href="#tile" x="405" y="186"/>
+    <use xlink:href="#tile" x="391.5" y="193.75"/>
+    <use xlink:href="#tile" x="378" y="201.5"/>
+    <use xlink:href="#tile" x="364.5" y="209.25"/>
+    <use xlink:href="#tile" x="351" y="217"/>
+    <use xlink:href="#tile" x="337.5" y="224.75"/>
+    <use xlink:href="#tile" x="324" y="232.5"/>
+    <use xlink:href="#tile" x="418.5" y="193.75"/>
+    <use xlink:href="#tile" x="405" y="201.5"/>
+    <use xlink:href="#tile" x="391.5" y="209.25"/>
+    <use xlink:href="#tile" x="378" y="217"/>
+    <use xlink:href="#tile" x="364.5" y="224.75"/>
+    <use xlink:href="#tile" x="351" y="232.5"/>
+    <use xlink:href="#tile" x="337.5" y="240.25"/>
+    <use xlink:href="#tile" x="432" y="201.5"/>
+    <use xlink:href="#tile" x="418.5" y="209.25"/>
+    <use xlink:href="#tile" x="405" y="217"/>
+    <use xlink:href="#tile" x="391.5" y="224.75"/>
+    <use xlink:href="#tile" x="378" y="232.5"/>
+    <use xlink:href="#tile" x="364.5" y="240.25"/>
+    <use xlink:href="#tile" x="351" y="248"/>
+    <use xlink:href="#tile" x="445.5" y="209.25"/>
+    <use xlink:href="#tile" x="432" y="217"/>
+    <use xlink:href="#tile" x="418.5" y="224.75"/>
+    <use xlink:href="#tile" x="405" y="232.5"/>
+    <use xlink:href="#tile" x="391.5" y="240.25"/>
+    <use xlink:href="#tile" x="378" y="248"/>
+    <use xlink:href="#tile" x="364.5" y="255.75"/>
+    <use xlink:href="#tile" x="459" y="217"/>
+    <use xlink:href="#tile" x="445.5" y="224.75"/>
+    <use xlink:href="#tile" x="432" y="232.5"/>
+    <use xlink:href="#tile" x="418.5" y="240.25"/>
+    <use xlink:href="#tile" x="405" y="248"/>
+    <use xlink:href="#tile" x="391.5" y="255.75"/>
+    <use xlink:href="#tile" x="378" y="263.5"/>
+    <use xlink:href="#tile" x="472.5" y="224.75"/>
+    <use xlink:href="#tile" x="459" y="232.5"/>
+    <use xlink:href="#tile" x="445.5" y="240.25"/>
+    <use xlink:href="#tile" x="432" y="248"/>
+    <use xlink:href="#tile" x="418.5" y="255.75"/>
+    <use xlink:href="#tile" x="405" y="263.5"/>
+    <use xlink:href="#tile" x="391.5" y="271.25"/>
+    <use xlink:href="#tile" x="486" y="232.5"/>
+    <use xlink:href="#tile" x="472.5" y="240.25"/>
+    <use xlink:href="#tile" x="459" y="248"/>
+    <use xlink:href="#tile" x="445.5" y="255.75"/>
+    <use xlink:href="#tile" x="432" y="263.5"/>
+    <use xlink:href="#tile" x="418.5" y="271.25"/>
+    <use xlink:href="#tile" x="405" y="279"/>
+    <use xlink:href="#tile" x="499.5" y="240.25"/>
+    <use xlink:href="#tile" x="486" y="248"/>
+    <use xlink:href="#tile" x="472.5" y="255.75"/>
+    <use xlink:href="#tile" x="459" y="263.5"/>
+    <use xlink:href="#tile" x="445.5" y="271.25"/>
+    <use xlink:href="#tile" x="432" y="279"/>
+    <use xlink:href="#tile" x="418.5" y="286.75"/>
+    <use xlink:href="#tile" x="513" y="248"/>
+    <use xlink:href="#tile" x="499.5" y="255.75"/>
+    <use xlink:href="#tile" x="486" y="263.5"/>
+    <use xlink:href="#tile" x="472.5" y="271.25"/>
+    <use xlink:href="#tile" x="459" y="279"/>
+    <use xlink:href="#tile" x="445.5" y="286.75"/>
+    <use xlink:href="#tile" x="432" y="294.5"/>
+    <use xlink:href="#tile" x="526.5" y="255.75"/>
+    <use xlink:href="#tile" x="513" y="263.5"/>
+    <use xlink:href="#tile" x="499.5" y="271.25"/>
+    <use xlink:href="#tile" x="486" y="279"/>
+    <use xlink:href="#tile" x="472.5" y="286.75"/>
+    <use xlink:href="#tile" x="459" y="294.5"/>
+    <use xlink:href="#tile" x="445.5" y="302.25"/>
+    <use xlink:href="#tile" x="540" y="263.5"/>
+    <use xlink:href="#tile" x="526.5" y="271.25"/>
+    <use xlink:href="#tile" x="513" y="279"/>
+    <use xlink:href="#tile" x="499.5" y="286.75"/>
+    <use xlink:href="#tile" x="486" y="294.5"/>
+    <use xlink:href="#tile" x="472.5" y="302.25"/>
+    <use xlink:href="#tile" x="459" y="310"/>
+    <use xlink:href="#tile" x="553.5" y="271.25"/>
+    <use xlink:href="#tile" x="540" y="279"/>
+    <use xlink:href="#tile" x="526.5" y="286.75"/>
+    <use xlink:href="#tile" x="513" y="294.5"/>
+    <use xlink:href="#tile" x="499.5" y="302.25"/>
+    <use xlink:href="#tile" x="486" y="310"/>
+    <use xlink:href="#tile" x="472.5" y="317.75"/>
+    <use xlink:href="#tile" x="567" y="279"/>
+    <use xlink:href="#tile" x="553.5" y="286.75"/>
+    <use xlink:href="#tile" x="540" y="294.5"/>
+    <use xlink:href="#tile" x="526.5" y="302.25"/>
+    <use xlink:href="#tile" x="513" y="310"/>
+    <use xlink:href="#tile" x="499.5" y="317.75"/>
+    <use xlink:href="#tile" x="486" y="325.5"/>
+    <use xlink:href="#tile" x="580.5" y="286.75"/>
+    <use xlink:href="#tile" x="567" y="294.5"/>
+    <use xlink:href="#tile" x="553.5" y="302.25"/>
+    <use xlink:href="#tile" x="540" y="310"/>
+    <use xlink:href="#tile" x="526.5" y="317.75"/>
+    <use xlink:href="#tile" x="513" y="325.5"/>
+    <use xlink:href="#tile" x="499.5" y="333.25"/>
+    <use xlink:href="#tile" x="594" y="294.5"/>
+    <use xlink:href="#tile" x="580.5" y="302.25"/>
+    <use xlink:href="#tile" x="567" y="310"/>
+    <use xlink:href="#tile" x="553.5" y="317.75"/>
+    <use xlink:href="#tile" x="540" y="325.5"/>
+    <use xlink:href="#tile" x="526.5" y="333.25"/>
+    <use xlink:href="#tile" x="513" y="341"/>
+    <use xlink:href="#tile" x="607.5" y="302.25"/>
+    <use xlink:href="#tile" x="594" y="310"/>
+    <use xlink:href="#tile" x="580.5" y="317.75"/>
+    <use xlink:href="#tile" x="567" y="325.5"/>
+    <use xlink:href="#tile" x="553.5" y="333.25"/>
+    <use xlink:href="#tile" x="540" y="341"/>
+    <use xlink:href="#tile" x="526.5" y="348.75"/>
+    <use xlink:href="#tile" x="621" y="310"/>
+    <use xlink:href="#tile" x="607.5" y="317.75"/>
+    <use xlink:href="#tile" x="594" y="325.5"/>
+    <use xlink:href="#tile" x="580.5" y="333.25"/>
+    <use xlink:href="#tile" x="567" y="341"/>
+    <use xlink:href="#tile" x="553.5" y="348.75"/>
+    <use xlink:href="#tile" x="540" y="356.5"/>
+    <use xlink:href="#tile" x="634.5" y="317.75"/>
+    <use xlink:href="#tile" x="621" y="325.5"/>
+    <use xlink:href="#tile" x="607.5" y="333.25"/>
+    <use xlink:href="#tile" x="594" y="341"/>
+    <use xlink:href="#tile" x="580.5" y="348.75"/>
+    <use xlink:href="#tile" x="567" y="356.5"/>
+    <use xlink:href="#tile" x="553.5" y="364.25"/>
+    <use xlink:href="#tile" x="648" y="325.5"/>
+    <use xlink:href="#tile" x="634.5" y="333.25"/>
+    <use xlink:href="#tile" x="621" y="341"/>
+    <use xlink:href="#tile" x="607.5" y="348.75"/>
+    <use xlink:href="#tile" x="594" y="356.5"/>
+    <use xlink:href="#tile" x="580.5" y="364.25"/>
+    <use xlink:href="#tile" x="567" y="372"/>
+    <use xlink:href="#tile" x="661.5" y="333.25"/>
+    <use xlink:href="#tile" x="648" y="341"/>
+    <use xlink:href="#tile" x="634.5" y="348.75"/>
+    <use xlink:href="#tile" x="621" y="356.5"/>
+    <use xlink:href="#tile" x="607.5" y="364.25"/>
+    <use xlink:href="#tile" x="594" y="372"/>
+    <use xlink:href="#tile" x="580.5" y="379.75"/>
+    <use xlink:href="#tile" x="675" y="341"/>
+    <use xlink:href="#tile" x="661.5" y="348.75"/>
+    <use xlink:href="#tile" x="648" y="356.5"/>
+    <use xlink:href="#tile" x="634.5" y="364.25"/>
+    <use xlink:href="#tile" x="621" y="372"/>
+    <use xlink:href="#tile" x="607.5" y="379.75"/>
+    <use xlink:href="#tile" x="594" y="387.5"/>
+    <use xlink:href="#tile" x="688.5" y="348.75"/>
+    <use xlink:href="#tile" x="675" y="356.5"/>
+    <use xlink:href="#tile" x="661.5" y="364.25"/>
+    <use xlink:href="#tile" x="648" y="372"/>
+    <use xlink:href="#tile" x="634.5" y="379.75"/>
+    <use xlink:href="#tile" x="621" y="387.5"/>
+    <use xlink:href="#tile" x="607.5" y="395.25"/>
+    <use xlink:href="#tile" x="702" y="356.5"/>
+    <use xlink:href="#tile" x="688.5" y="364.25"/>
+    <use xlink:href="#tile" x="675" y="372"/>
+    <use xlink:href="#tile" x="661.5" y="379.75"/>
+    <use xlink:href="#tile" x="648" y="387.5"/>
+    <use xlink:href="#tile" x="634.5" y="395.25"/>
+    <use xlink:href="#tile" x="621" y="403"/>
+    <use xlink:href="#tile" x="715.5" y="364.25"/>
+    <use xlink:href="#tile" x="702" y="372"/>
+    <use xlink:href="#tile" x="688.5" y="379.75"/>
+    <use xlink:href="#tile" x="675" y="387.5"/>
+    <use xlink:href="#tile" x="661.5" y="395.25"/>
+    <use xlink:href="#tile" x="648" y="403"/>
+    <use xlink:href="#tile" x="634.5" y="410.75"/>
+    <use xlink:href="#tile" x="729" y="372"/>
+    <use xlink:href="#tile" x="715.5" y="379.75"/>
+    <use xlink:href="#tile" x="702" y="387.5"/>
+    <use xlink:href="#tile" x="688.5" y="395.25"/>
+    <use xlink:href="#tile" x="675" y="403"/>
+    <use xlink:href="#tile" x="661.5" y="410.75"/>
+    <use xlink:href="#tile" x="648" y="418.5"/>
+    <use xlink:href="#tile" x="742.5" y="379.75"/>
+    <use xlink:href="#tile" x="729" y="387.5"/>
+    <use xlink:href="#tile" x="715.5" y="395.25"/>
+    <use xlink:href="#tile" x="702" y="403"/>
+    <use xlink:href="#tile" x="688.5" y="410.75"/>
+    <use xlink:href="#tile" x="675" y="418.5"/>
+    <use xlink:href="#tile" x="661.5" y="426.25"/>
+    <use xlink:href="#tile" x="756" y="387.5"/>
+    <use xlink:href="#tile" x="742.5" y="395.25"/>
+    <use xlink:href="#tile" x="729" y="403"/>
+    <use xlink:href="#tile" x="715.5" y="410.75"/>
+    <use xlink:href="#tile" x="702" y="418.5"/>
+    <use xlink:href="#tile" x="688.5" y="426.25"/>
+    <use xlink:href="#tile" x="675" y="434"/>
+    <use xlink:href="#tile" x="769.5" y="395.25"/>
+    <use xlink:href="#tile" x="756" y="403"/>
+    <use xlink:href="#tile" x="742.5" y="410.75"/>
+    <use xlink:href="#tile" x="729" y="418.5"/>
+    <use xlink:href="#tile" x="715.5" y="426.25"/>
+    <use xlink:href="#tile" x="702" y="434"/>
+    <use xlink:href="#tile" x="688.5" y="441.75"/>
+    <use xlink:href="#tile" x="783" y="403"/>
+    <use xlink:href="#tile" x="769.5" y="410.75"/>
+    <use xlink:href="#tile" x="756" y="418.5"/>
+    <use xlink:href="#tile" x="742.5" y="426.25"/>
+    <use xlink:href="#tile" x="729" y="434"/>
+    <use xlink:href="#tile" x="715.5" y="441.75"/>
+    <use xlink:href="#tile" x="702" y="449.5"/>
+    <use xlink:href="#tile" x="796.5" y="410.75"/>
+    <use xlink:href="#tile" x="783" y="418.5"/>
+    <g transform="translate(432 248)" clip-path="url(#lot)"><use class="rise" xlink:href="#tower" fill="#60e3d2" transform="translate(0 -130)"/></g>
+    <g transform="translate(594 387.5)" clip-path="url(#lot)"><use class="rise" xlink:href="#tower" fill="#41d4bf" transform="translate(0 -53)"/></g>
+    <g transform="translate(648 372)" clip-path="url(#lot)"><use class="rise" xlink:href="#tower" fill="#60e3d2" transform="translate(0 -106)"/></g>
+    <g transform="translate(688.5 364.25)" clip-path="url(#lot)"><use class="rise" xlink:href="#tower" fill="#41d4bf" transform="translate(0 -53)"/></g>
+    <g transform="translate(742.5 379.75)" clip-path="url(#lot)"><use class="rise" xlink:href="#tower" fill="#85ede3" transform="translate(0 -191)"/></g>
+    <g transform="translate(729 387.5)" clip-path="url(#lot)"><use class="rise" xlink:href="#tower" fill="#41d4bf" transform="translate(0 -53)"/></g>
+    <g transform="translate(702 403)" clip-path="url(#lot)"><use class="rise" xlink:href="#tower" fill="#41d4bf" transform="translate(0 -53)"/></g>
+    <g transform="translate(688.5 410.75)" clip-path="url(#lot)"><use class="rise" xlink:href="#tower" fill="#41d4bf" transform="translate(0 -75)"/></g>
+    <g transform="translate(675 418.5)" clip-path="url(#lot)"><use class="rise" xlink:href="#tower" fill="#41d4bf" transform="translate(0 -53)"/></g>
+    <g transform="translate(715.5 426.25)" clip-path="url(#lot)"><use class="rise" xlink:href="#tower" fill="#85ede3" transform="translate(0 -212)"/></g>
+    <g transform="translate(702 434)" clip-path="url(#lot)"><use class="rise" xlink:href="#tower" fill="#41d4bf" transform="translate(0 -92)"/></g>
+    <g transform="translate(688.5 441.75)" clip-path="url(#lot)"><use class="rise" xlink:href="#tower" fill="#41d4bf" transform="translate(0 -53)"/></g>
+    <g transform="translate(783 403)" clip-path="url(#lot)"><use class="rise" xlink:href="#tower" fill="#41d4bf" transform="translate(0 -75)"/></g>
+    <g transform="translate(769.5 410.75)" clip-path="url(#lot)"><use class="rise" xlink:href="#tower" fill="#41d4bf" transform="translate(0 -75)"/></g>
+    <g transform="translate(742.5 426.25)" clip-path="url(#lot)"><use class="rise" xlink:href="#tower" fill="#41d4bf" transform="translate(0 -75)"/></g>
+    <g transform="translate(715.5 441.75)" clip-path="url(#lot)"><use class="rise" xlink:href="#tower" fill="#41d4bf" transform="translate(0 -53)"/></g>
+    <g transform="translate(702 449.5)" clip-path="url(#lot)"><use class="rise" xlink:href="#tower" fill="#41d4bf" transform="translate(0 -75)"/></g>
+    <g transform="translate(783 418.5)" clip-path="url(#lot)"><use class="rise" xlink:href="#tower" fill="#41d4bf" transform="translate(0 -53)"/></g>
+  </g>
+</svg>
